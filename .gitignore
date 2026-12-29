@@ -1,0 +1,7 @@
+# the Android app and its decompiled sources are not part of this repository
+apk/
+jadx/
+jadx.log
+*.xapk
+*.apk
+__pycache__/

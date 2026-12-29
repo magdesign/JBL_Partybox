@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=PartyBox Remote
+Comment=Volume, lights and sounds of a JBL PartyBox over Bluetooth, offline
+Exec=partybox-remote
+Icon=audio-speakers-symbolic
+Terminal=false
+Categories=AudioVideo;Utility;
+StartupWMClass=org.magi.partyboxRemote
